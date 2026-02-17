@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Do Press the Button</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="top-left">
+          <a href="author.html" class="author-link">About Author Page </a>
+          <p class="goal-text">
+                Goal: Find all the endings to get a clue and open the safe to win.
+            </p>
+        </div>
+        <div id="timer-display">0:00</div>
+    </header>
+
+    <main>
+        <p class="instructions">
+            Just click the button at random times and think when each ending will appear.
+        </p>
+        <button id="main-game-btn"></button>
+        <div id="ending-output"></div>
+    </main>
+
+    <footer>
+        <div class="vault-container">
+            <div class="vault-header">VAULT</div>
+            <div class="safe-bar">
+                <input type="text" id="safe-input" placeholder="PASSCODE">
+                <button id="safe-unlock-btn">ENTER</button>
+            </div>
+        </div>
+    </footer>
+<script src="style.js"></script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+body {
+    margin: 0;
+    min-height: 800px;
+    background-image: url("images/my-background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+}
+
+.game-bg {
+    margin: 0;
+    height: 100vh;
+    background-color: #1a1c2c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    color: #ffffff;
+}
+
+header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+.author-link {
+    color: #00d2ff;
+    text-decoration: none;
+    font-weight: bold;
+    border-bottom: 2px solid #000;
+}
+
+.goal-text {
+    font-size: 20px;
+    margin-top: 10px;
+    max-width: 250px;
+}
+
+#timer-display {
+    font-size: 28px;
+    font-weight: bold;
+    font-family: "Courier New", monospace;
+    color: #ffce00;
+    text-shadow: 2px 2px #000;
+}
+
+main {
+    text-align: center;
+}
+
+.instructions {
+    color: #cbd5e1;
+    margin-bottom: 30px;
+}
+
+#main-game-btn {
+    width: 200px;
+    height: 190px;
+    background: red;
+    border: 4px solid #800000;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 8px #800000;
+}
+
+#main-game-btn:active {
+    transform: translateY(4px);
+    box-shadow: 0 4px #800000;
+}
+
+#ending-output {
+    margin-top: 25px;
+    font-weight: bold;
+    font-size: 18px;
+    min-height: 50px;
+    color: green;
+}
+
+footer {
+    position: absolute;
+    bottom: 25px;
+    right: 25px;
+}
+
+.vault-container {
+    padding: 12px;
+    border: 3px solid #000;
+    border-radius: 8px;
+    box-shadow: 5px 5px 0 #000;
+}
+
+.vault-header {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #94a3b8;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.safe-bar {
+    display: flex;
+    gap: 8px;
+}
+
+#safe-input {
+    background: #001a2e;
+    border: 1px solid #22c55e;
+    color: green;
+    padding: 10px;
+    width: 130px;
+    font-family: monospace;
+    outline: none;
+}
+
+#safe-unlock-btn {
+    background: #55C955;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+}
